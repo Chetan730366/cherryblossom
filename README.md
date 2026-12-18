@@ -2,6 +2,12 @@
 
 A florist-themed static website built with **HTML and CSS**. The page uses floral imagery, custom typography and a simple navigation layout to present a flower-shop style web experience.
 
+## Live demo
+
+[Open the deployed website](https://chetan730366.github.io/cherryblossom/)
+
+This is a frontend practice/demo page. Some marketing copy on the current page is sample placeholder text.
+
 ## Features
 
 - Navigation header.
